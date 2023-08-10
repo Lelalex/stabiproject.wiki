@@ -32,20 +32,17 @@ You can use the following example URI.</p>
 
 
 </div></div><!--EndFragment-->
-</body>
-</html>[5. Exercise: Clone an existing repository](https://www.vogella.com/tutorials/EclipseGit/article.html#exercise-clone-an-existing-repository)
 
-In this exercise you will clone a Git repository and import the existing projects from this repository into your workspace.
+<!--StartFragment--><h2 id="Excercise in text form"><a >Clone existing repository in text form</a></h2>
 
-For this, select File  Import…​|Git|Projects from Git.
-Importing projects via EGit
+Select File  Import…​|Git|Projects from Git. Importing projects via EGit
 
 Select Clone URI in the next dialog.
 URI selected in EGit
 
 Enter the URL to your Git repository which you want to clone. You can use the following example URI.
 
-git://github.com/vogella/eclipse4book.git
+git://github.com/lelalex/stabiproject.git
 URI entered in the dialog
 
 The above link uses the git protocol, alternatively you can also use the http protocol: http://github.com/vogella/eclipse4book.git
@@ -53,7 +50,8 @@ The above link uses the git protocol, alternatively you can also use the http pr
 
 Git supports several protocols, e.g. git://, ssh:// and https://. You can paste the clone URL to the first line of the dialog, the rest of the dialog is filled based on this data.
 
-Some proxy servers block the git:// and ssh:// prThe above link uses the git protocol, alternatively you can also use the http protocol: http://github.com/vogella/eclipse4book.gitotocols. If you face issues, please try to use the https:// or http:// protocol.
+Some proxy servers block the git:// and ssh:// pr
+The above link uses the git protocol, alternatively you can also use the http protocol: http://github.com/vogella/eclipse4book.gitotocols. If you face issues, please try to use the https:// or http:// protocol.
 
 After pressing the Next button the system will allow you to import the existing branches. Select at least the master branch.
 URI entered in the dialog
@@ -68,3 +66,7 @@ Once this dialog is completed, you have clone the remote repository into a local
 	
 
 The project may not compile, as you may miss pre-requisites. For this exercises, this can be ignored, the purpose of it was to learn how to clone a repository.
+
+_Credit: Lars Vogel https://www.vogella.com/tutorials/EclipseGit_
+</body>
+</html>
